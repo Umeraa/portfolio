@@ -510,8 +510,18 @@ main {
   box-shadow: var(--shadow-lift);
 }
 
-.project + .project {
+.entry.project + .entry.project {
   margin-top: 20px;
+}
+
+.split > .project {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.split > .project a {
+  margin-top: auto;
 }
 
 .chips {
@@ -671,8 +681,39 @@ main {
   }
 
   .nav {
+    position: relative;
     align-items: flex-start;
     flex-direction: column;
+    gap: 4px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-right: 52px;
+  }
+
+  .theme-toggle {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+  }
+
+  .nav-end {
+    width: 100%;
+  }
+
+  .navlinks {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0;
+  }
+
+  .navlinks a {
+    justify-content: center;
+    padding-inline: 4px;
   }
 
   .numbers {
@@ -691,6 +732,18 @@ main {
 
   .contact-form {
     padding: 20px;
+  }
+}
+
+@media (max-width: 579px) {
+  .navlinks {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-height: 480px) {
+  .site-header {
+    position: static;
   }
 }
 

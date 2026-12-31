@@ -510,17 +510,6 @@ main {
   box-shadow: var(--shadow-lift);
 }
 
-/* Leave the project title visible below the sticky, wrapping navigation. */
-.entry.project[id] {
-  scroll-margin-top: 8rem;
-}
-
-@media (max-width: 579px) {
-  .entry.project[id] {
-    scroll-margin-top: 11rem;
-  }
-}
-
 .entry.project + .entry.project {
   margin-top: 20px;
 }

@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects — Umera Shaikh</title>
-  <meta name="description" content="ChronoSync and PySecure cybersecurity projects.">
+  <meta name="description" content="Explore ChronoSync, a forensic timeline tool, and Web Venom, a security scanner for Flask, Django and FastAPI.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects — Umera Shaikh">
-  <meta property="og:description" content="ChronoSync and PySecure cybersecurity projects.">
+  <meta property="og:description" content="Explore ChronoSync, a forensic timeline tool, and Web Venom, a security scanner for Flask, Django and FastAPI.">
   <link rel="canonical" href="https://portfolio.umeraintern.workers.dev/projects">
   <meta property="og:url" content="https://portfolio.umeraintern.workers.dev/projects">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=4">
   <script src="/theme.js?v=2" defer></script>
   <script src="/reveal.js?v=2" defer></script>
 </head>
@@ -48,7 +48,7 @@
       Two academic projects that reflect my interests in forensics and application security.
      </p>
     </div>
-    <article class="entry project reveal">
+    <article id="chronosync" class="entry project reveal">
      <p class="meta">
       Major project · Semesters 7–8
      </p>
@@ -84,23 +84,26 @@
       </li>
      </ul>
     </article>
-    <article class="entry project reveal">
+    <article id="web-venom" class="entry project reveal">
      <p class="meta">
       Academic project · Semester 6
      </p>
      <h2>
-      PySecure
+      Web Venom
      </h2>
      <p>
       <strong>
-       Hybrid SAST and DAST vulnerability scanning library
+       Security testing for Python web applications
       </strong>
      </p>
      <p>
-      PySecure combines Python AST analysis with dynamic tests to find SQL injection, cross-site scripting, server-side template injection and configuration weaknesses in Flask and Django applications.
+      Web Venom analyses source code and tests how Flask, Django and FastAPI apps respond to a limited set of requests. It flags issues such as SQL injection, cross-site scripting and unsafe configuration.
      </p>
      <p>
-      The library generates JSON and HTML reports with OWASP-aligned risk scores and remediation suggestions.
+      Its HTML and JSON reports map findings to the OWASP Top 10. Developers can compare two scans offline to see which issues they fixed and which ones are new.
+     </p>
+     <p>
+      <a href="https://github.com/PranavObliterates/WebVenom">View Web Venom on GitHub</a>
      </p>
      <ul class="chips">
       <li>
@@ -113,7 +116,7 @@
        DAST
       </li>
       <li>
-       OWASP
+       OWASP Top 10
       </li>
      </ul>
     </article>
